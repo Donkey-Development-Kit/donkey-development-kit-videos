@@ -1,5 +1,9 @@
 {
  "videos": {
+  "ddk-coding-agent": {
+   "dur": 73.3,
+   "mb": 1.2
+  },
   "ddk-init-doctor": {
    "dur": 127.2,
    "mb": 2.2
