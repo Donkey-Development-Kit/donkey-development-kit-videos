@@ -11,6 +11,18 @@
   "ddk-quickstart": {
    "dur": 128.7,
    "mb": 3.0
+  },
+  "ddk-routing-fallback": {
+   "dur": 162.8,
+   "mb": 2.7
+  },
+  "ddk-site-tour": {
+   "dur": 140.7,
+   "mb": 2.4
+  },
+  "ddk-why-gateway-aware": {
+   "dur": 119.9,
+   "mb": 2.3
   }
  }
 }
