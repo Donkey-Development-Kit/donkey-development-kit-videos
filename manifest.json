@@ -5,11 +5,11 @@
    "mb": 1.2
   },
   "ddk-init-doctor": {
-   "dur": 127.2,
+   "dur": 130.3,
    "mb": 2.2
   },
   "ddk-native-objects": {
-   "dur": 140.5,
+   "dur": 142.2,
    "mb": 2.2
   },
   "ddk-quickstart": {
@@ -17,7 +17,7 @@
    "mb": 3.0
   },
   "ddk-routing-fallback": {
-   "dur": 162.8,
+   "dur": 158.2,
    "mb": 2.7
   },
   "ddk-site-tour": {
@@ -25,7 +25,7 @@
    "mb": 2.4
   },
   "ddk-three-minutes": {
-   "dur": 148.1,
+   "dur": 145.7,
    "mb": 2.3
   },
   "ddk-version-compat": {
