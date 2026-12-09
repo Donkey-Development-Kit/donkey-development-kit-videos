@@ -1,5 +1,9 @@
 {
  "videos": {
+  "ddk-a2a-call": {
+   "dur": 107.9,
+   "mb": 1.5
+  },
   "ddk-coding-agent": {
    "dur": 73.3,
    "mb": 1.2
@@ -7,6 +11,10 @@
   "ddk-init-doctor": {
    "dur": 130.3,
    "mb": 2.2
+  },
+  "ddk-mcp-tools": {
+   "dur": 93.6,
+   "mb": 1.1
   },
   "ddk-native-objects": {
    "dur": 142.2,
