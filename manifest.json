@@ -49,15 +49,15 @@
    "mb": 1.1
   },
   "ddk-native-objects": {
-   "dur": 142.2,
-   "mb": 2.2
+   "dur": 141.2,
+   "mb": 2.1
   },
   "ddk-publish-verify": {
    "dur": 56.7,
    "mb": 0.5
   },
   "ddk-quickstart": {
-   "dur": 136.8,
+   "dur": 137.1,
    "mb": 2.9
   },
   "ddk-refusal-handlers": {
