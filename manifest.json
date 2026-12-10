@@ -65,7 +65,7 @@
    "mb": 2.6
   },
   "ddk-scan-scaffold": {
-   "dur": 105.4,
+   "dur": 105.5,
    "mb": 1.4
   },
   "ddk-serve-expose": {
@@ -85,7 +85,7 @@
    "mb": 4.0
   },
   "ddk-version-compat": {
-   "dur": 73.9,
+   "dur": 74.0,
    "mb": 0.8
   },
   "ddk-why-gateway-aware": {
