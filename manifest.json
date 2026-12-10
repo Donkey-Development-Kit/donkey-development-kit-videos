@@ -4,13 +4,33 @@
    "dur": 107.9,
    "mb": 1.5
   },
+  "ddk-budget-pacing": {
+   "dur": 208.3,
+   "mb": 3.4
+  },
   "ddk-coding-agent": {
    "dur": 73.3,
    "mb": 1.2
   },
+  "ddk-custom-policies": {
+   "dur": 259.7,
+   "mb": 3.8
+  },
   "ddk-discovery": {
    "dur": 67.5,
    "mb": 0.7
+  },
+  "ddk-gateway-step-up": {
+   "dur": 221.2,
+   "mb": 3.6
+  },
+  "ddk-hitl-approvals": {
+   "dur": 227.0,
+   "mb": 3.3
+  },
+  "ddk-identity-obo": {
+   "dur": 222.6,
+   "mb": 3.5
   },
   "ddk-init-doctor": {
    "dur": 130.3,
@@ -36,6 +56,10 @@
    "dur": 136.8,
    "mb": 2.9
   },
+  "ddk-refusal-handlers": {
+   "dur": 216.4,
+   "mb": 3.6
+  },
   "ddk-routing-fallback": {
    "dur": 158.2,
    "mb": 2.7
@@ -55,6 +79,10 @@
   "ddk-three-minutes": {
    "dur": 145.7,
    "mb": 2.3
+  },
+  "ddk-typed-refusals": {
+   "dur": 227.2,
+   "mb": 4.0
   },
   "ddk-version-compat": {
    "dur": 73.9,
