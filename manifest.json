@@ -25,8 +25,8 @@
    "mb": 3.4
   },
   "ddk-gateway-step-up": {
-   "dur": 221.2,
-   "mb": 3.6
+   "dur": 209.0,
+   "mb": 3.3
   },
   "ddk-hitl-approvals": {
    "dur": 227.0,
@@ -61,7 +61,7 @@
    "mb": 2.9
   },
   "ddk-refusal-handlers": {
-   "dur": 216.4,
+   "dur": 214.5,
    "mb": 3.6
   },
   "ddk-routing-fallback": {
