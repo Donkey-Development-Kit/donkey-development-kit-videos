@@ -20,6 +20,10 @@
    "dur": 67.5,
    "mb": 0.7
   },
+  "ddk-gateway-policies": {
+   "dur": 224.2,
+   "mb": 3.4
+  },
   "ddk-gateway-step-up": {
    "dur": 221.2,
    "mb": 3.6
