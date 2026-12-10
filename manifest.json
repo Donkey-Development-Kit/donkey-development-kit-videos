@@ -28,6 +28,10 @@
    "dur": 142.2,
    "mb": 2.2
   },
+  "ddk-publish-verify": {
+   "dur": 56.7,
+   "mb": 0.5
+  },
   "ddk-quickstart": {
    "dur": 136.8,
    "mb": 2.9
