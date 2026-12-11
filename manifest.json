@@ -12,6 +12,14 @@
    "dur": 73.3,
    "mb": 1.2
   },
+  "ddk-correlation-ids": {
+   "dur": 99.0,
+   "mb": 1.4
+  },
+  "ddk-cost-attribution": {
+   "dur": 125.4,
+   "mb": 2.2
+  },
   "ddk-custom-policies": {
    "dur": 259.7,
    "mb": 3.8
@@ -55,6 +63,10 @@
   "ddk-new-agent": {
    "dur": 158.6,
    "mb": 3.0
+  },
+  "ddk-otel-spans": {
+   "dur": 125.4,
+   "mb": 2.2
   },
   "ddk-publish-verify": {
    "dur": 56.7,
