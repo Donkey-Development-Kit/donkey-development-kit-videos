@@ -64,6 +64,10 @@
    "dur": 158.6,
    "mb": 3.0
   },
+  "ddk-new-mcp": {
+   "dur": 149.9,
+   "mb": 2.4
+  },
   "ddk-otel-spans": {
    "dur": 125.4,
    "mb": 2.2
