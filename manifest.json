@@ -4,6 +4,10 @@
    "dur": 107.5,
    "mb": 1.4
   },
+  "ddk-air-gapped": {
+   "dur": 234.7,
+   "mb": 3.3
+  },
   "ddk-budget-pacing": {
    "dur": 208.3,
    "mb": 3.4
