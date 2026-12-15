@@ -64,6 +64,10 @@
    "dur": 111.6,
    "mb": 1.4
   },
+  "ddk-mcp-faults": {
+   "dur": 248.5,
+   "mb": 3.6
+  },
   "ddk-mcp-tools": {
    "dur": 93.4,
    "mb": 1.1
