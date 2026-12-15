@@ -96,6 +96,10 @@
    "dur": 110.2,
    "mb": 1.6
   },
+  "ddk-simulate-in-tests": {
+   "dur": 240.1,
+   "mb": 3.4
+  },
   "ddk-simulator": {
    "dur": 185.3,
    "mb": 2.8
