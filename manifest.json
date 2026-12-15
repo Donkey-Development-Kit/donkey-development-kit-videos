@@ -4,6 +4,10 @@
    "dur": 107.5,
    "mb": 1.4
   },
+  "ddk-a2a-faults": {
+   "dur": 292.7,
+   "mb": 4.6
+  },
   "ddk-air-gapped": {
    "dur": 234.7,
    "mb": 3.3
@@ -11,6 +15,10 @@
   "ddk-budget-pacing": {
    "dur": 208.3,
    "mb": 3.4
+  },
+  "ddk-ci": {
+   "dur": 210.8,
+   "mb": 2.8
   },
   "ddk-coding-agent": {
    "dur": 73.3,
@@ -111,6 +119,10 @@
   "ddk-site-tour": {
    "dur": 140.4,
    "mb": 2.3
+  },
+  "ddk-testing-conformance": {
+   "dur": 218.8,
+   "mb": 3.3
   },
   "ddk-three-minutes": {
    "dur": 144.5,
