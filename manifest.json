@@ -8,6 +8,18 @@
    "dur": 292.7,
    "mb": 4.6
   },
+  "ddk-a2d-f5-publish": {
+   "dur": 110.9,
+   "mb": 2.0
+  },
+  "ddk-a2d-scaffold-agent": {
+   "dur": 173.7,
+   "mb": 2.7
+  },
+  "ddk-a2d-scaffold-mcp": {
+   "dur": 120.3,
+   "mb": 1.8
+  },
   "ddk-air-gapped": {
    "dur": 234.7,
    "mb": 3.3
