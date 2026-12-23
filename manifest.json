@@ -5,7 +5,7 @@
    "mb": 1.4
   },
   "ddk-a2a-faults": {
-   "dur": 292.7,
+   "dur": 290.8,
    "mb": 4.6
   },
   "ddk-a2d-f5-publish": {
@@ -81,8 +81,8 @@
    "mb": 1.4
   },
   "ddk-mcp-faults": {
-   "dur": 248.5,
-   "mb": 3.6
+   "dur": 249.1,
+   "mb": 3.7
   },
   "ddk-mcp-tools": {
    "dur": 93.4,
@@ -133,7 +133,7 @@
    "mb": 3.4
   },
   "ddk-simulator": {
-   "dur": 185.3,
+   "dur": 183.4,
    "mb": 2.8
   },
   "ddk-site-tour": {
@@ -201,7 +201,7 @@
    "mb": 5.1
   },
   "ddk-typed-refusals": {
-   "dur": 226.5,
+   "dur": 227.2,
    "mb": 4.0
   },
   "ddk-version-compat": {
